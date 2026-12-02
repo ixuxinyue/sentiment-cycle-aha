@@ -2831,5 +2831,17 @@
       "limit_down_count": 0,
       "up_count": 3131
     }
+  },
+  {
+    "date": "20261201",
+    "market_index": 82.64,
+    "super_short_sentiment": 65.0,
+    "losing_money_effect": 68.89,
+    "details": {
+      "limit_up_count": 65,
+      "bomb_count": 38,
+      "limit_down_count": 16,
+      "up_count": 1652
+    }
   }
 ]
