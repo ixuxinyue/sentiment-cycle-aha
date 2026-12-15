@@ -2951,5 +2951,17 @@
       "limit_down_count": 6,
       "up_count": 2057
     }
+  },
+  {
+    "date": "20261215",
+    "market_index": 95.85,
+    "super_short_sentiment": 40.0,
+    "losing_money_effect": 103.18,
+    "details": {
+      "limit_up_count": 40,
+      "bomb_count": 28,
+      "limit_down_count": 31,
+      "up_count": 1917
+    }
   }
 ]
